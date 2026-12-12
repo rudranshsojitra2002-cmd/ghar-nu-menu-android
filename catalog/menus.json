@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "menus": [
+    {
+      "id": "menu-gujarati-everyday-lunch",
+      "titleGu": "રોજિંદી ગુજરાતી થાળી",
+      "titleEn": "Everyday Gujarati Lunch",
+      "cuisineId": "gujarati",
+      "descriptionGu": "બપોરના ભોજન માટે હળવી અને સંતુલિત ગુજરાતી થાળી.",
+      "recipeIds": ["sev-tameta-gujarati", "tuver-dal-gujarati", "masala-chaas-gujarati"]
+    },
+    {
+      "id": "menu-kathiyawadi-dinner",
+      "titleGu": "કાઠિયાવાડી સાંજનું ભોજન",
+      "titleEn": "Kathiyawadi Dinner Special",
+      "cuisineId": "kathiyawadi",
+      "descriptionGu": "રોટલા, ઓળો, લસણિયો સ્વાદ અને દહીં તીખારી સાથેનું કાઠિયાવાડી મેનુ.",
+      "recipeIds": ["ringan-no-olo-kathiyawadi", "sev-tameta-kathiyawadi", "bajra-rotlo-kathiyawadi", "dahi-tikhari-kathiyawadi"]
+    },
+    {
+      "id": "menu-surti-winter-feast",
+      "titleGu": "સુરતી શિયાળુ ઉજાણી",
+      "titleEn": "Surti Winter Special",
+      "cuisineId": "surti",
+      "descriptionGu": "તાજા લીલા મસાલાવાળું સુરતી ઊંધિયું અને મસાલા છાશ.",
+      "recipeIds": ["undhiyu-surti", "masala-chaas-gujarati"]
+    },
+    {
+      "id": "menu-light-khichdi-night",
+      "titleGu": "રાતની હળવી ખીચડી-છાશ",
+      "titleEn": "Light Khichdi Dinner",
+      "cuisineId": "gujarati",
+      "descriptionGu": "ઓછી સામગ્રીમાં ઝટપટ બનતું રાત્રિભોજન.",
+      "recipeIds": ["vaghareli-khichdi-gujarati", "dahi-tikhari-kathiyawadi", "masala-chaas-gujarati"]
+    }
+  ]
+}

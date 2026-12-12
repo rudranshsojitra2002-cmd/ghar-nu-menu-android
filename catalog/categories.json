@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "ingredientGroups": [
+    {
+      "id": "veg",
+      "nameGu": "શાકભાજી",
+      "nameEn": "Vegetables",
+      "sortOrder": 1
+    },
+    {
+      "id": "kathol",
+      "nameGu": "કઠોળ",
+      "nameEn": "Pulses & Kathol",
+      "sortOrder": 2
+    },
+    {
+      "id": "dal",
+      "nameGu": "દાળ",
+      "nameEn": "Dals & Lentils",
+      "sortOrder": 3
+    },
+    {
+      "id": "other",
+      "nameGu": "મસાલા અને અન્ય સામગ્રી",
+      "nameEn": "Spices, Flours & Other",
+      "sortOrder": 4
+    }
+  ],
+  "dishTypes": [
+    {
+      "id": "shaak",
+      "nameGu": "શાક",
+      "nameEn": "Sabzi / Shaak",
+      "sortOrder": 1
+    },
+    {
+      "id": "dal_kadhi",
+      "nameGu": "દાળ અને કઢી",
+      "nameEn": "Dal & Kadhi",
+      "sortOrder": 2
+    },
+    {
+      "id": "rice_khichdi",
+      "nameGu": "ભાત અને ખીચડી",
+      "nameEn": "Rice & Khichdi",
+      "sortOrder": 3
+    },
+    {
+      "id": "roti_bhakhri",
+      "nameGu": "રોટલી અને રોટલો",
+      "nameEn": "Rotli & Rotlo",
+      "sortOrder": 4
+    },
+    {
+      "id": "farsan",
+      "nameGu": "ફરસાણ",
+      "nameEn": "Farsan & Snacks",
+      "sortOrder": 5
+    },
+    {
+      "id": "side",
+      "nameGu": "સાઈડ ડિશ અને પીણાં",
+      "nameEn": "Sides & Accompaniments",
+      "sortOrder": 6
+    }
+  ],
+  "cuisines": [
+    {
+      "id": "gujarati",
+      "nameGu": "ગુજરાતી",
+      "nameEn": "Classic Gujarati",
+      "sortOrder": 1
+    },
+    {
+      "id": "kathiyawadi",
+      "nameGu": "કાઠિયાવાડી",
+      "nameEn": "Kathiyawadi",
+      "sortOrder": 2
+    },
+    {
+      "id": "surti",
+      "nameGu": "સુરતી",
+      "nameEn": "Surti",
+      "sortOrder": 3
+    },
+    {
+      "id": "kutchi",
+      "nameGu": "કચ્છી",
+      "nameEn": "Kutchi",
+      "sortOrder": 4
+    },
+    {
+      "id": "charotar",
+      "nameGu": "ચરોતર",
+      "nameEn": "Charotar",
+      "sortOrder": 5
+    },
+    {
+      "id": "north_gujarat",
+      "nameGu": "ઉત્તર ગુજરાત",
+      "nameEn": "North Gujarat",
+      "sortOrder": 6
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "ingredients": [
+    { "id": "ing_tameta", "nameGu": "ટામેટા", "nameEn": "Tomatoes", "groupId": "veg", "defaultUnit": "ગ્રામ", "isStaple": false },
+    { "id": "ing_bataka", "nameGu": "બટાકા", "nameEn": "Potatoes", "groupId": "veg", "defaultUnit": "ગ્રામ", "isStaple": false },
+    { "id": "ing_ringan", "nameGu": "રીંગણ (ઓળા/નાના)", "nameEn": "Brinjal / Eggplant", "groupId": "veg", "defaultUnit": "ગ્રામ", "isStaple": false },
+    { "id": "ing_bhinda", "nameGu": "ભીંડા", "nameEn": "Okra / Ladyfinger", "groupId": "veg", "defaultUnit": "ગ્રામ", "isStaple": false },
+    { "id": "ing_surti_papdi", "nameGu": "સુરતી પાપડી (વાલોળ)", "nameEn": "Surti Valor Papdi Beans", "groupId": "veg", "defaultUnit": "ગ્રામ", "isStaple": false },
+    { "id": "ing_ratalu", "nameGu": "રતાળુ", "nameEn": "Purple Yam", "groupId": "veg", "defaultUnit": "ગ્રામ", "isStaple": false },
+    { "id": "ing_shakkariya", "nameGu": "શક્કરિયા", "nameEn": "Sweet Potato", "groupId": "veg", "defaultUnit": "ગ્રામ", "isStaple": false },
+    { "id": "ing_ravaiya", "nameGu": "નાના રવૈયા", "nameEn": "Baby Brinjal", "groupId": "veg", "defaultUnit": "ગ્રામ", "isStaple": false },
+    { "id": "ing_kela", "nameGu": "કાચા કેળા", "nameEn": "Raw Banana", "groupId": "veg", "defaultUnit": "નંગ", "isStaple": false },
+    { "id": "ing_dungli", "nameGu": "ડુંગળી", "nameEn": "Onion", "groupId": "veg", "defaultUnit": "ગ્રામ", "isStaple": false },
+    { "id": "ing_lasan", "nameGu": "લસણ", "nameEn": "Garlic", "groupId": "veg", "defaultUnit": "કળી", "isStaple": false },
+    { "id": "ing_lilu_lasan", "nameGu": "લીલું લસણ", "nameEn": "Green Garlic", "groupId": "veg", "defaultUnit": "ગ્રામ", "isStaple": false },
+    { "id": "ing_adu", "nameGu": "આદુ", "nameEn": "Ginger", "groupId": "veg", "defaultUnit": "ટુકડો", "isStaple": false },
+    { "id": "ing_lila_marcha", "nameGu": "લીલા મરચા", "nameEn": "Green Chillies", "groupId": "veg", "defaultUnit": "નંગ", "isStaple": false },
+    { "id": "ing_kothmir", "nameGu": "તાજી કોથમીર", "nameEn": "Fresh Coriander", "groupId": "veg", "defaultUnit": "ઝૂડી", "isStaple": false },
+    { "id": "ing_methi_bhaji", "nameGu": "તાજી મેથીની ભાજી", "nameEn": "Fresh Fenugreek Leaves", "groupId": "veg", "defaultUnit": "ઝૂડી", "isStaple": false },
+
+    { "id": "ing_tuver_lilva", "nameGu": "લીલી તુવેર (તુવેર દાણા)", "nameEn": "Fresh Pigeon Peas", "groupId": "kathol", "defaultUnit": "ગ્રામ", "isStaple": false },
+    { "id": "ing_mag", "nameGu": "આખા મગ", "nameEn": "Whole Green Moong", "groupId": "kathol", "defaultUnit": "કપ", "isStaple": false },
+    { "id": "ing_chana_deshi", "nameGu": "દેશી ચણા", "nameEn": "Desi Brown Chickpeas", "groupId": "kathol", "defaultUnit": "કપ", "isStaple": false },
+    { "id": "ing_val", "nameGu": "કડવા વાલ", "nameEn": "Field Beans (Val)", "groupId": "kathol", "defaultUnit": "કપ", "isStaple": false },
+
+    { "id": "ing_tuver_dal", "nameGu": "તુવેર દાળ", "nameEn": "Split Pigeon Pea Dal", "groupId": "dal", "defaultUnit": "કપ", "isStaple": true },
+    { "id": "ing_mag_photra_dal", "nameGu": "મગની ફોતરાવાળી દાળ", "nameEn": "Split Green Moong Dal", "groupId": "dal", "defaultUnit": "કપ", "isStaple": true },
+    { "id": "ing_mag_mogar_dal", "nameGu": "મગની મોગર દાળ", "nameEn": "Yellow Moong Dal", "groupId": "dal", "defaultUnit": "કપ", "isStaple": true },
+    { "id": "ing_chana_dal", "nameGu": "ચણાની દાળ", "nameEn": "Chana Dal", "groupId": "dal", "defaultUnit": "કપ", "isStaple": true },
+
+    { "id": "ing_besan_sev", "nameGu": "રતલામી / જાડી બેસન સેવ", "nameEn": "Thick Besan Sev", "groupId": "other", "defaultUnit": "કપ", "isStaple": false },
+    { "id": "ing_singtel", "nameGu": "સીંગતેલ", "nameEn": "Groundnut Oil", "groupId": "other", "defaultUnit": "ચમચી", "isStaple": true },
+    { "id": "ing_ghee", "nameGu": "શુદ્ધ ઘી", "nameEn": "Desi Ghee", "groupId": "other", "defaultUnit": "ચમચી", "isStaple": true },
+    { "id": "ing_gol", "nameGu": "દેશી ગોળ", "nameEn": "Jaggery", "groupId": "other", "defaultUnit": "ચમચી", "isStaple": true },
+    { "id": "ing_dahi", "nameGu": "તાજું દહીં", "nameEn": "Fresh Curd / Yogurt", "groupId": "other", "defaultUnit": "કપ", "isStaple": false },
+    { "id": "ing_chaas", "nameGu": "છાશ", "nameEn": "Buttermilk", "groupId": "other", "defaultUnit": "ગ્લાસ", "isStaple": false },
+    { "id": "ing_besan", "nameGu": "ચણાનો લોટ (બેસન)", "nameEn": "Gram Flour", "groupId": "other", "defaultUnit": "કપ", "isStaple": true },
+    { "id": "ing_bajri_lot", "nameGu": "બાજરીનો લોટ", "nameEn": "Pearl Millet Flour", "groupId": "other", "defaultUnit": "કપ", "isStaple": false },
+    { "id": "ing_chokha", "nameGu": "ખિચડીયા ચોખા", "nameEn": "Short-grain Rice", "groupId": "other", "defaultUnit": "કપ", "isStaple": true },
+    { "id": "ing_singdana", "nameGu": "સીંગદાણા", "nameEn": "Peanuts", "groupId": "other", "defaultUnit": "ચમચી", "isStaple": true },
+    { "id": "ing_tal", "nameGu": "સફેદ તલ", "nameEn": "White Sesame Seeds", "groupId": "other", "defaultUnit": "ચમચી", "isStaple": true },
+    { "id": "ing_khaman_nariyel", "nameGu": "તાજું ખમણેલું નાળિયેર", "nameEn": "Fresh Grated Coconut", "groupId": "other", "defaultUnit": "કપ", "isStaple": false }
+  ]
+}

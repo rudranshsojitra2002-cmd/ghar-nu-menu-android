@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "catalogueVersion": "1.0.0",
+  "versionCode": 100,
+  "lastUpdated": "2026-12-11T23:00:00Z",
+  "titleGu": "ઘરની રસોઈ — ગુજરાતી વાનગી અને સામગ્રી કૅટેલોગ",
+  "changelog": [
+    "પ્રથમ પબ્લિક કૅટેલોગ: શાકભાજી, કઠોળ, દાળ અને મસાલા સાથે ૩૬ સામગ્રી ઉમેરી.",
+    "ગુજરાતી અને કાઠિયાવાડી સેવ-ટામેટા તથા સુરતી અને કાઠિયાવાડી ઊંધિયું અલગ રેકોર્ડ તરીકે ઉમેર્યા.",
+    "રોજિંદી ગુજરાતી થાળી, કાઠિયાવાડી રાત્રિભોજન અને શિયાળુ સુરતી મેનુ ઉમેર્યા."
+  ],
+  "files": {
+    "categories": "categories.json",
+    "ingredients": "ingredients.json",
+    "recipes": "recipes.json",
+    "menus": "menus.json"
+  },
+  "counts": {
+    "categories": 16,
+    "ingredients": 36,
+    "recipes": 12,
+    "menus": 4
+  }
+}

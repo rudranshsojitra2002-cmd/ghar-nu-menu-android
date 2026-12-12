@@ -1,0 +1,6 @@
+{
+  "name": "Ghar ni Rasoi — Gujarati Recipe & Remote Catalogue",
+  "description": "Offline-first Gujarati ingredient, recipe, and shopping list app powered by a remotely updatable GitHub JSON catalogue without APK rebuilds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,348 @@
+{
+  "schemaVersion": 1,
+  "recipes": [
+    {
+      "id": "sev-tameta-gujarati",
+      "nameGu": "સેવ ટામેટાનું શાક (ગુજરાતી શૈલી)",
+      "nameEn": "Gujarati Sev Tameta nu Shaak",
+      "dishTypeId": "shaak",
+      "cuisineId": "gujarati",
+      "variantGroupId": "sev-tameta",
+      "variantLabelGu": "ગુજરાતી · મીઠો-ખાટો સ્વાદ",
+      "prepMinutes": 20,
+      "servings": 3,
+      "imageKey": "sev-tameta",
+      "descriptionGu": "પાકા ટામેટા, દેશી ગોળ અને હળદર-ધાણાજીરુંના સંતુલિત વઘાર સાથે બનતું રોજિંદું ગુજરાતી સેવ ટામેટા.",
+      "ingredients": [
+        { "ingredientId": "ing_tameta", "quantityGu": "૪૦૦ ગ્રામ પાકા ટામેટા" },
+        { "ingredientId": "ing_besan_sev", "quantityGu": "૧.૫ કપ જાડી સેવ" },
+        { "ingredientId": "ing_gol", "quantityGu": "૧.૫ ચમચી દેશી ગોળ" },
+        { "ingredientId": "ing_singtel", "quantityGu": "૨ ચમચી સીંગતેલ" },
+        { "ingredientId": "ing_lila_marcha", "quantityGu": "૨ ઝીણા સમારેલા લીલા મરચા" },
+        { "ingredientId": "ing_adu", "quantityGu": "૧/૨ ઇંચ છીણેલું આદુ" },
+        { "ingredientId": "ing_kothmir", "quantityGu": "૨ ચમચી સમારેલી કોથમીર" }
+      ],
+      "stepsGu": [
+        "કઢાઈમાં સીંગતેલ ગરમ કરી રાઈ, જીરું અને હિંગનો વઘાર કરો.",
+        "ઝીણા સમારેલા લીલા મરચા અને છીણેલું આદુ ઉમેરી અડધી મિનિટ સાંતળો.",
+        "ઝીણા સમારેલા ટામેટા, હળદર, ધાણાજીરું અને મીઠું ઉમેરી ટામેટા નરમ થાય ત્યાં સુધી ઢાંકીને પકાવો.",
+        "અડધો કપ ગરમ પાણી અને ગોળ ઉમેરી રસો ૨ મિનિટ ઉકાળો.",
+        "પીરસવાના સમયે જ ઉપરથી બેસન સેવ અને તાજી કોથમીર ઉમેરી ગરમાગરમ રોટલી સાથે પીરસો."
+      ],
+      "recommendedSideIds": ["masala-chaas-gujarati"]
+    },
+    {
+      "id": "sev-tameta-kathiyawadi",
+      "nameGu": "સેવ ટામેટાનું શાક (કાઠિયાવાડી શૈલી)",
+      "nameEn": "Kathiyawadi Sev Tameta nu Shaak",
+      "dishTypeId": "shaak",
+      "cuisineId": "kathiyawadi",
+      "variantGroupId": "sev-tameta",
+      "variantLabelGu": "કાઠિયાવાડી · તીખો લસણિયો સ્વાદ",
+      "prepMinutes": 22,
+      "servings": 3,
+      "imageKey": "sev-tameta",
+      "descriptionGu": "લસણ-લાલ મરચાની ચટણી અને રસાદાર તીખા વઘાર સાથેનું અસલ કાઠિયાવાડી સેવ ટામેટા, બાજરીના રોટલા સાથે ઉત્તમ.",
+      "ingredients": [
+        { "ingredientId": "ing_tameta", "quantityGu": "૪૫૦ ગ્રામ દેશી ટામેટા" },
+        { "ingredientId": "ing_besan_sev", "quantityGu": "૧.૫ કપ રતલામી જાડી સેવ" },
+        { "ingredientId": "ing_lasan", "quantityGu": "૮-૧૦ કળી વાટેલું લસણ" },
+        { "ingredientId": "ing_dungli", "quantityGu": "૧ મધ્યમ ઝીણી સમારેલી ડુંગળી" },
+        { "ingredientId": "ing_singtel", "quantityGu": "૩ ચમચી સીંગતેલ" },
+        { "ingredientId": "ing_lila_marcha", "quantityGu": "૨ તીખા લીલા મરચા" },
+        { "ingredientId": "ing_kothmir", "quantityGu": "૨ ચમચી કોથમીર" }
+      ],
+      "stepsGu": [
+        "ખાંડણીમાં લસણ અને કાશ્મીરી લાલ મરચું વાટીને પેસ્ટ તૈયાર કરો.",
+        "સીંગતેલ ગરમ કરી રાઈ, જીરું, હિંગ અને ઝીણી સમારેલી ડુંગળી ગુલાબી થાય ત્યાં સુધી સાંતળો.",
+        "વાટેલી લસણ-મરચાની ચટણી ઉમેરી તેલ છૂટે ત્યાં સુધી શેકો.",
+        "સમારેલા દેશી ટામેટા, હળદર, ધાણાજીરું અને મીઠું ઉમેરી રસો ઘટ્ટ થાય ત્યાં સુધી ઉકાળો.",
+        "ઉપરથી રતલામી સેવ અને કોથમીર ભભરાવી બાજરીના રોટલા સાથે પીરસો."
+      ],
+      "recommendedSideIds": ["bajra-rotlo-kathiyawadi", "dahi-tikhari-kathiyawadi"]
+    },
+    {
+      "id": "undhiyu-surti",
+      "nameGu": "સુરતી ઊંધિયું",
+      "nameEn": "Surti Undhiyu",
+      "dishTypeId": "shaak",
+      "cuisineId": "surti",
+      "variantGroupId": "undhiyu",
+      "variantLabelGu": "સુરતી · લીલો મસાલો અને મુઠિયા",
+      "prepMinutes": 65,
+      "servings": 6,
+      "imageKey": "undhiyu",
+      "descriptionGu": "સુરતી પાપડી, રતાળુ, શક્કરિયા, નાના રવૈયા અને મેથીના મુઠિયા સાથે લીલા લસણ-નાળિયેર-કોથમીરના મસાલામાં ધીમા તાપે બનતું શાહી ઊંધિયું.",
+      "ingredients": [
+        { "ingredientId": "ing_surti_papdi", "quantityGu": "૩૫૦ ગ્રામ સુરતી પાપડી" },
+        { "ingredientId": "ing_ratalu", "quantityGu": "૨૦૦ ગ્રામ રતાળુના ટુકડા" },
+        { "ingredientId": "ing_shakkariya", "quantityGu": "૧૫૦ ગ્રામ શક્કરિયા" },
+        { "ingredientId": "ing_ravaiya", "quantityGu": "૬ નાના રવૈયા" },
+        { "ingredientId": "ing_kela", "quantityGu": "૧ કાચું કેળું" },
+        { "ingredientId": "ing_tuver_lilva", "quantityGu": "૧૫૦ ગ્રામ લીલી તુવેર" },
+        { "ingredientId": "ing_methi_bhaji", "quantityGu": "૧ ઝૂડી મેથીની ભાજી (મુઠિયા માટે)" },
+        { "ingredientId": "ing_besan", "quantityGu": "૧ કપ ચણાનો લોટ" },
+        { "ingredientId": "ing_khaman_nariyel", "quantityGu": "૧ કપ તાજું ખમણેલું નાળિયેર" },
+        { "ingredientId": "ing_lilu_lasan", "quantityGu": "૧૦૦ ગ્રામ લીલું લસણ" },
+        { "ingredientId": "ing_kothmir", "quantityGu": "૧ મોટી ઝૂડી કોથમીર" },
+        { "ingredientId": "ing_tal", "quantityGu": "૨ ચમચી સફેદ તલ" },
+        { "ingredientId": "ing_singtel", "quantityGu": "૪ ચમચી સીંગતેલ" }
+      ],
+      "stepsGu": [
+        "મેથીની ભાજી, બેસન, હળદર, ધાણાજીરું અને ખાંડ-લીંબુથી નાના મેથી મુઠિયા તૈયાર કરી તળી લો.",
+        "ખમણેલું નાળિયેર, કોથમીર, લીલું લસણ, આદુ, લીલા મરચા, તલ અને સીંગદાણા ભેળવી લીલો ભરવાનો મસાલો બનાવો.",
+        "રવૈયા અને કાચા કેળામાં કાપા મૂકી લીલો મસાલો ભરો; રતાળુ અને શક્કરિયાને હળવા સાંતળી લો.",
+        "જાડા તળિયાવાળા વાસણમાં સીંગતેલ, અજમો અને હિંગનો વઘાર કરી પાપડી, લીલી તુવેર, મસાલો અને શાકભાજી થર બનાવીને ગોઠવો.",
+        "વચ્ચે તળેલા મુઠિયા મૂકી વરાળથી ૨૫ મિનિટ ધીમા તાપે પકાવો."
+      ],
+      "recommendedSideIds": ["masala-chaas-gujarati"]
+    },
+    {
+      "id": "undhiyu-kathiyawadi",
+      "nameGu": "કાઠિયાવાડી ઊંધિયું",
+      "nameEn": "Kathiyawadi Undhiyu",
+      "dishTypeId": "shaak",
+      "cuisineId": "kathiyawadi",
+      "variantGroupId": "undhiyu",
+      "variantLabelGu": "કાઠિયાવાડી · લાલ મસાલો અને રસાદાર",
+      "prepMinutes": 55,
+      "servings": 6,
+      "imageKey": "undhiyu",
+      "descriptionGu": "લાલ મરચું, લસણ, સીંગદાણાના ભુક્કા અને ઘટ્ટ ટામેટા-મસાલા રસા સાથેનું તીખું-ચટાકેદાર કાઠિયાવાડી ઊંધિયું.",
+      "ingredients": [
+        { "ingredientId": "ing_surti_papdi", "quantityGu": "૨૫૦ ગ્રામ વાલોળ પાપડી" },
+        { "ingredientId": "ing_bataka", "quantityGu": "૨૦૦ ગ્રામ નાના બટાકા" },
+        { "ingredientId": "ing_ravaiya", "quantityGu": "૬ નાના રવૈયા" },
+        { "ingredientId": "ing_ratalu", "quantityGu": "૧૫૦ ગ્રામ રતાળુ" },
+        { "ingredientId": "ing_tuver_lilva", "quantityGu": "૧૫૦ ગ્રામ તુવેર દાણા" },
+        { "ingredientId": "ing_tameta", "quantityGu": "૨૦૦ ગ્રામ ટામેટા પ્યુરી" },
+        { "ingredientId": "ing_lasan", "quantityGu": "૧૨ કળી વાટેલું લસણ" },
+        { "ingredientId": "ing_singdana", "quantityGu": "૩ ચમચી શેકેલા સીંગદાણાનો ભુક્કો" },
+        { "ingredientId": "ing_bajri_lot", "quantityGu": "૧/૨ કપ બાજરીનો લોટ (મુઠિયા માટે)" },
+        { "ingredientId": "ing_methi_bhaji", "quantityGu": "૧ ઝૂડી મેથી" },
+        { "ingredientId": "ing_singtel", "quantityGu": "૫ ચમચી સીંગતેલ" }
+      ],
+      "stepsGu": [
+        "બાજરીનો લોટ, બેસન અને મેથીની ભાજીમાંથી કાઠિયાવાડી મુઠિયા વાળી તળી લો.",
+        "સીંગદાણાનો ભુક્કો, વાટેલું લસણ, કાશ્મીરી લાલ મરચું અને ધાણાજીરું ભેળવી લાલ મસાલો બનાવો.",
+        "રવૈયા અને નાના બટાકામાં મસાલો ભરી તેલમાં હળવા સાંતળી લો.",
+        "વઘારમાં ટામેટા પ્યુરી અને બચેલો લાલ મસાલો સાંતળી પાપડી, તુવેર દાણા અને રતાળુ ઉમેરો.",
+        "ગરમ પાણી ઉમેરી રસો ઉકાળો અને છેલ્લે મુઠિયા તથા કોથમીર ઉમેરી ધીમા તાપે પકાવો."
+      ],
+      "recommendedSideIds": ["bajra-rotlo-kathiyawadi", "masala-chaas-gujarati"]
+    },
+    {
+      "id": "tuver-dal-gujarati",
+      "nameGu": "ગુજરાતી તુવેર દાળ",
+      "nameEn": "Gujarati Sweet & Tangy Tuver Dal",
+      "dishTypeId": "dal_kadhi",
+      "cuisineId": "gujarati",
+      "variantGroupId": "tuver-dal",
+      "variantLabelGu": "ગુજરાતી · ગોળ-ટામેટા વાળી દાળ",
+      "prepMinutes": 30,
+      "servings": 4,
+      "imageKey": "thali",
+      "descriptionGu": "લવિંગ-તજ, રાઈ-જીરું, મીઠા લીમડા અને ટામેટા-ગોળના ખાટા-મીઠા સ્વાદ સાથેની અસલ ગુજરાતી દાળ.",
+      "ingredients": [
+        { "ingredientId": "ing_tuver_dal", "quantityGu": "૧ કપ તુવેર દાળ" },
+        { "ingredientId": "ing_tameta", "quantityGu": "૧ મોટું ટામેટું" },
+        { "ingredientId": "ing_gol", "quantityGu": "૨ ચમચી દેશી ગોળ" },
+        { "ingredientId": "ing_singdana", "quantityGu": "૧.૫ ચમચી કાચા સીંગદાણા" },
+        { "ingredientId": "ing_ghee", "quantityGu": "૧.૫ ચમચી શુદ્ધ ઘી" },
+        { "ingredientId": "ing_adu", "quantityGu": "૧ ચમચી આદુ-મરચાની પેસ્ટ" },
+        { "ingredientId": "ing_kothmir", "quantityGu": "૨ ચમચી સમારેલી કોથમીર" }
+      ],
+      "stepsGu": [
+        "તુવેર દાળ ધોઈને હળદર, મીઠું અને સીંગદાણા સાથે ૩ સીટી સુધી બાફી લો અને બ્લેન્ડ કરી લો.",
+        "દાળમાં સમારેલા ટામેટા, ગોળ, લાલ મરચું, ધાણાજીરું અને લીંબુ/કોકમ ઉમેરી ૧૦ મિનિટ ઉકાળો.",
+        "નાની વઘારીમાં ઘી ગરમ કરી રાઈ, જીરું, મેથીના દાણા, તજ-લવિંગ, સૂકું લાલ મરચું, હિંગ અને મીઠો લીમડો તતડાવો.",
+        "દાળમાં વઘાર ઉમેરી તરત જ ઢાંકી દો અને ઉપરથી કોથમીર ભભરાવો."
+      ],
+      "recommendedSideIds": ["masala-chaas-gujarati"]
+    },
+    {
+      "id": "lasaniya-bataka-kathiyawadi",
+      "nameGu": "કાઠિયાવાડી લસણિયા બટાકા",
+      "nameEn": "Kathiyawadi Lasaniya Bataka",
+      "dishTypeId": "shaak",
+      "cuisineId": "kathiyawadi",
+      "variantGroupId": "lasaniya-bataka",
+      "variantLabelGu": "કાઠિયાવાડી · તીખું લસણનું શાક",
+      "prepMinutes": 25,
+      "servings": 4,
+      "imageKey": "thali",
+      "descriptionGu": "નાના બાફેલા બટાકા અને લાલ મરચા-લસણની ચટણીમાં સીંગતેલમાં લપેટાયેલું પ્રખ્યાત કાઠિયાવાડી શાક.",
+      "ingredients": [
+        { "ingredientId": "ing_bataka", "quantityGu": "૫૦૦ ગ્રામ નાના બટાકા" },
+        { "ingredientId": "ing_lasan", "quantityGu": "૧૫ કળી લસણ" },
+        { "ingredientId": "ing_tameta", "quantityGu": "૨ ટામેટા ઝીણા સમારેલા" },
+        { "ingredientId": "ing_dahi", "quantityGu": "૨ ચમચી તાજું દહીં" },
+        { "ingredientId": "ing_singtel", "quantityGu": "૩ ચમચી સીંગતેલ" },
+        { "ingredientId": "ing_kothmir", "quantityGu": "૨ ચમચી કોથમીર" }
+      ],
+      "stepsGu": [
+        "નાના બટાકા ૮૦% બાફી છોલીને કાંટાથી નાના કાણા પાડો.",
+        "લસણ અને લાલ મરચું વાટીને પેસ્ટ બનાવો અને દહીંમાં ધાણાજીરું-હળદર ભેળવો.",
+        "સીંગતેલમાં રાઈ-જીરું અને લસણની પેસ્ટ સાંતળી ટામેટા અને દહીંનું મિશ્રણ ઉમેરો.",
+        "બટાકા ઉમેરી મસાલો લપેટાય અને તેલ છૂટે ત્યાં સુધી ૭-૮ મિનિટ ધીમા તાપે પકાવો."
+      ],
+      "recommendedSideIds": ["bajra-rotlo-kathiyawadi", "dahi-tikhari-kathiyawadi"]
+    },
+    {
+      "id": "ringan-no-olo-kathiyawadi",
+      "nameGu": "કાઠિયાવાડી રીંગણનો ઓળો",
+      "nameEn": "Kathiyawadi Ringan no Olo",
+      "dishTypeId": "shaak",
+      "cuisineId": "kathiyawadi",
+      "variantGroupId": "ringan-olo",
+      "variantLabelGu": "કાઠિયાવાડી · શેકેલા રીંગણનો સ્મોકી સ્વાદ",
+      "prepMinutes": 30,
+      "servings": 4,
+      "imageKey": "thali",
+      "descriptionGu": "તાપ પર શેકેલા મોટા રીંગણમાં લીલું લસણ, લીલી ડુંગળી, સીંગતેલ અને તાજા મસાલા સાથે બનતો અસલ શિયાળુ ઓળો.",
+      "ingredients": [
+        { "ingredientId": "ing_ringan", "quantityGu": "૨ મોટા ભરતાના રીંગણ" },
+        { "ingredientId": "ing_lilu_lasan", "quantityGu": "૧/૨ કપ સમારેલું લીલું લસણ" },
+        { "ingredientId": "ing_dungli", "quantityGu": "૧ કપ ઝીણી સમારેલી ડુંગળી" },
+        { "ingredientId": "ing_tameta", "quantityGu": "૧ ટામેટું" },
+        { "ingredientId": "ing_lila_marcha", "quantityGu": "૨ લીલા મરચા" },
+        { "ingredientId": "ing_singtel", "quantityGu": "૩ ચમચી સીંગતેલ" },
+        { "ingredientId": "ing_kothmir", "quantityGu": "૩ ચમચી કોથમીર" }
+      ],
+      "stepsGu": [
+        "રીંગણ પર તેલ લગાવી ધીમા તાપે ચારે બાજુથી નરમ થાય ત્યાં સુધી શેકો અને છાલ ઉતારી મસળી લો.",
+        "કઢાઈમાં સીંગતેલ ગરમ કરી જીરું, હિંગ, લીલું લસણ અને ડુંગળી સાંતળો.",
+        "લીલા મરચા, ટામેટું, લાલ મરચું અને ધાણાજીરું ઉમેરી પકાવો.",
+        "મસળેલું રીંગણ ઉમેરી ૫ મિનિટ ચડવા દો અને ઉપરથી તાજી કોથમીર તથા ઘી ઉમેરી રોટલા સાથે પીરસો."
+      ],
+      "recommendedSideIds": ["bajra-rotlo-kathiyawadi", "masala-chaas-gujarati"]
+    },
+    {
+      "id": "vaghareli-khichdi-gujarati",
+      "nameGu": "ગુજરાતી વઘારેલી ખીચડી",
+      "nameEn": "Gujarati Vaghareli Khichdi",
+      "dishTypeId": "rice_khichdi",
+      "cuisineId": "gujarati",
+      "variantGroupId": "khichdi",
+      "variantLabelGu": "ગુજરાતી · ઘી-મસાલા ખીચડી",
+      "prepMinutes": 25,
+      "servings": 4,
+      "imageKey": "thali",
+      "descriptionGu": "ચોખા, મગની ફોતરાવાળી દાળ, બટાકા-ટામેટા અને શુદ્ધ ઘીના વઘાર સાથેની હળવી અને સ્વાદિષ્ટ વઘારેલી ખીચડી.",
+      "ingredients": [
+        { "ingredientId": "ing_chokha", "quantityGu": "૧ કપ ખિચડીયા ચોખા" },
+        { "ingredientId": "ing_mag_photra_dal", "quantityGu": "૧/૨ કપ મગની ફોતરાવાળી દાળ" },
+        { "ingredientId": "ing_bataka", "quantityGu": "૧ સમારેલું બટાકું" },
+        { "ingredientId": "ing_tameta", "quantityGu": "૧ ટામેટું" },
+        { "ingredientId": "ing_ghee", "quantityGu": "૨ ચમચી શુદ્ધ ઘી" },
+        { "ingredientId": "ing_lasan", "quantityGu": "૪ કળી લસણ (વૈકલ્પિક)" },
+        { "ingredientId": "ing_kothmir", "quantityGu": "૨ ચમચી કોથમીર" }
+      ],
+      "stepsGu": [
+        "ચોખા અને મગની દાળ ધોઈને ૨૦ મિનિટ પલાળી રાખો.",
+        "કુકરમાં ઘી ગરમ કરી રાઈ, જીરું, તજ-લવિંગ, મીઠો લીમડો અને હિંગનો વઘાર કરો.",
+        "બટાકા, ટામેટા, હળદર અને લાલ મરચું ઉમેરી ૨ મિનિટ સાંતળો.",
+        "દાળ-ચોખા અને ૩.૫ કપ ગરમ પાણી ઉમેરી ૩ સીટી વગાડો અને ઘી-કોથમીર સાથે પીરસો."
+      ],
+      "recommendedSideIds": ["dahi-tikhari-kathiyawadi", "masala-chaas-gujarati"]
+    },
+    {
+      "id": "bhinda-nu-shaak-gujarati",
+      "nameGu": "મસાલેદાર ભીંડાનું શાક",
+      "nameEn": "Gujarati Bhinda nu Shaak",
+      "dishTypeId": "shaak",
+      "cuisineId": "gujarati",
+      "variantGroupId": "bhinda",
+      "variantLabelGu": "ગુજરાતી · સીંગદાણા મસાલા ભીંડા",
+      "prepMinutes": 20,
+      "servings": 3,
+      "imageKey": "thali",
+      "descriptionGu": "ચીકાશ વગર છૂટો અને ક્રિસ્પી બનતો સીંગદાણા-તલના મસાલા વાળો ગુજરાતી ભીંડો.",
+      "ingredients": [
+        { "ingredientId": "ing_bhinda", "quantityGu": "૩૫૦ ગ્રામ કૂણા ભીંડા" },
+        { "ingredientId": "ing_singdana", "quantityGu": "૨ ચમચી સીંગદાણાનો ભુક્કો" },
+        { "ingredientId": "ing_tal", "quantityGu": "૧ ચમચી સફેદ તલ" },
+        { "ingredientId": "ing_singtel", "quantityGu": "૨.૫ ચમચી સીંગતેલ" },
+        { "ingredientId": "ing_kothmir", "quantityGu": "૨ ચમચી કોથમીર" }
+      ],
+      "stepsGu": [
+        "ભીંડા ધોઈને કોરા લૂછી મધ્યમ ટુકડા સમારી લો.",
+        "કઢાઈમાં સીંગતેલ ગરમ કરી અજમો અને હિંગ ઉમેરી ભીંડા ખુલ્લા તાપે પકાવો.",
+        "ભીંડા ૮૦% ચડી જાય એટલે હળદર, ધાણાજીરું, લાલ મરચું, સીંગદાણાનો ભુક્કો અને તલ ઉમેરો.",
+        "છેલ્લે મીઠું અને અડધા લીંબુનો રસ ઉમેરી ૨ મિનિટ શેકી રોટલી સાથે પીરસો."
+      ],
+      "recommendedSideIds": ["tuver-dal-gujarati"]
+    },
+    {
+      "id": "bajra-rotlo-kathiyawadi",
+      "nameGu": "બાજરીનો રોટલો",
+      "nameEn": "Kathiyawadi Bajra Rotlo",
+      "dishTypeId": "roti_bhakhri",
+      "cuisineId": "kathiyawadi",
+      "variantGroupId": "rotlo",
+      "variantLabelGu": "કાઠિયાવાડી · હાથથી થાપેલો રોટલો",
+      "prepMinutes": 15,
+      "servings": 2,
+      "imageKey": "thali",
+      "descriptionGu": "હૂંફાળા પાણીથી બાંધેલા બાજરીના લોટમાંથી માટીની તાવડી પર શેકેલો અને ઘી-માખણ ચોપડેલો રોટલો.",
+      "ingredients": [
+        { "ingredientId": "ing_bajri_lot", "quantityGu": "૧.૫ કપ તાજો બાજરીનો લોટ" },
+        { "ingredientId": "ing_ghee", "quantityGu": "૧ ચમચી શુદ્ધ ઘી" }
+      ],
+      "stepsGu": [
+        "બાજરીના લોટમાં મીઠું અને હૂંફાળું પાણી ઉમેરી સારી રીતે મસળી નરમ કણક બાંધો.",
+        "હથેળી વડે ગોળ થાપીને માટી કે લોખંડની ગરમ તવી પર નાખો.",
+        "બંને બાજુ ટપકાં પડે તેમ શેકીને ઉપરથી શુદ્ધ ઘી લગાવી પીરસો."
+      ],
+      "recommendedSideIds": []
+    },
+    {
+      "id": "dahi-tikhari-kathiyawadi",
+      "nameGu": "કાઠિયાવાડી દહીં તીખારી",
+      "nameEn": "Kathiyawadi Dahi Tikhari",
+      "dishTypeId": "side",
+      "cuisineId": "kathiyawadi",
+      "variantGroupId": "dahi-tikhari",
+      "variantLabelGu": "સાઈડ ડિશ · ૫ મિનિટમાં તૈયાર",
+      "prepMinutes": 5,
+      "servings": 2,
+      "imageKey": "thali",
+      "descriptionGu": "તાજા ઘટ્ટ દહીં પર લસણ, લાલ મરચું અને જીરુંના ગરમાગરમ વઘાર સાથેની ઝટપટ સાઈડ ડિશ.",
+      "ingredients": [
+        { "ingredientId": "ing_dahi", "quantityGu": "૧.૫ કપ ઘટ્ટ દહીં" },
+        { "ingredientId": "ing_lasan", "quantityGu": "૬ કળી લસણ" },
+        { "ingredientId": "ing_singtel", "quantityGu": "૧.૫ ચમચી સીંગતેલ" },
+        { "ingredientId": "ing_kothmir", "quantityGu": "૧ ચમચી કોથમીર" }
+      ],
+      "stepsGu": [
+        "દહીંને હળવું ફેંટીને તેમાં મીઠું અને શેકેલું જીરું ઉમેરો.",
+        "સીંગતેલમાં રાઈ, જીરું, હિંગ અને વાટેલું લસણ-લાલ મરચું સાંતળી ગરમ વઘાર દહીં પર રેડો.",
+        "કોથમીર ભભરાવી ખીચડી કે રોટલા સાથે પીરસો."
+      ],
+      "recommendedSideIds": []
+    },
+    {
+      "id": "masala-chaas-gujarati",
+      "nameGu": "ગુજરાતી મસાલા છાશ",
+      "nameEn": "Gujarati Masala Chaas",
+      "dishTypeId": "side",
+      "cuisineId": "gujarati",
+      "variantGroupId": "chaas",
+      "variantLabelGu": "સાઈડ ડિશ · ઠંડું પીણું",
+      "prepMinutes": 5,
+      "servings": 2,
+      "imageKey": "thali",
+      "descriptionGu": "શેકેલું જીરું, સંચળ, કોથમીર અને મીઠા લીમડાના સ્વાદ સાથેની તાજગીભરી છાશ.",
+      "ingredients": [
+        { "ingredientId": "ing_chaas", "quantityGu": "૨ ગ્લાસ તાજી છાશ" },
+        { "ingredientId": "ing_kothmir", "quantityGu": "૧ ચમચી ઝીણી કોથમીર" },
+        { "ingredientId": "ing_lila_marcha", "quantityGu": "૧/૨ નાનું લીલું મરચું" }
+      ],
+      "stepsGu": [
+        "તાજી છાશમાં સંચળ, શેકેલું જીરું પાવડર અને ચપટી હિંગ ઉમેરો.",
+        "વાટેલી કોથમીર-મરચાની પેસ્ટ ઉમેરી સારી રીતે વલોવી ઠંડી પીરસો."
+      ],
+      "recommendedSideIds": []
+    }
+  ]
+}
