@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.GharNiRasoi" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#F9F9F8</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+    </style>
+</resources>

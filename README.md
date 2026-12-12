@@ -3,7 +3,7 @@
 This repository contains:
 
 1. **Public Remote Catalogue (`catalog/*.json`)** — stored separately from Android app code so you can update ingredients, vegetables, pulses/kathol, dals, dishes, regional recipe variations, sides, cuisines, and menus directly via GitHub **without rebuilding or reinstalling the APK**.
-2. **Android Reference Client (`android/RemoteCatalogRepository.kt`)** — Kotlin repository pattern demonstrating HTTPS fetching, version checks, schema validation, offline caching, and user-state preservation.
+2. **Android App (`android/`)** — full Jetpack Compose + Kotlin Gradle project that fetches the remote catalogue over HTTPS, validates schemas, caches data offline, and compiles to a downloadable `app-debug.apk` via GitHub Actions.
 3. **Interactive Web Companion (`src/`)** — live browser app implementing the exact Gujarati UI, offline caching, schema validator, and remote GitHub raw-content sync behavior.
 
 ---
@@ -115,8 +115,9 @@ git push origin main
 ## 5. APK Builds vs. Catalogue-Only Updates
 
 - **Catalogue-only updates (`catalog/*.json`) do NOT require a new APK build.** Existing users receive the new ingredients and recipes over HTTPS on startup or manual refresh.
-- **App code or UI changes (`android/`, `src/`, layouts, schema version bumps) DO require a new APK build** through GitHub Actions.
-- The included workflow `.github/workflows/android-apk.yml` ignores `catalog/**` and `README.md` so catalogue commits never trigger unnecessary APK builds.
+- **App code or UI changes (`android/`, `.github/workflows/android-apk.yml`) DO require a new APK build** through GitHub Actions.
+- The workflow `.github/workflows/android-apk.yml` ignores `catalog/**` and `README.md` so catalogue commits never trigger unnecessary APK builds.
+- After pushing `android/` and `.github/workflows/android-apk.yml` to `main`, open **Actions -> Build Android APK -> latest run -> Artifacts** and download **`ghar-ni-rasoi-debug-apk`** (which contains `app-debug.apk`). You can also trigger a build manually anytime via **Run workflow**.
 
 ---
 
